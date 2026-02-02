@@ -1,0 +1,90 @@
+[
+  {
+    "className": "Advanced Algebra & Trigonometry",
+    "block": 1,
+    "days": ["A", "B", "C", "D", "E", "F", "G"],
+    "teacher": "Wolf, Tricia",
+    "room": "D215",
+    "term": "FY"
+  },
+  {
+    "className": "Financial Literacy",
+    "block": 2,
+    "days": ["A", "B", "C", "D", "E", "F", "G"],
+    "teacher": "Dohan, Alexander",
+    "room": "G106",
+    "term": "S1"
+  },
+  {
+    "className": "World Cuisine",
+    "block": 2,
+    "days": ["A", "B", "C", "D", "E", "F", "G"],
+    "teacher": "Blair, Camille",
+    "room": "B105",
+    "term": "S2"
+  },
+  {
+    "className": "Honors NJIT IS219 Advanced Website Development W",
+    "block": 3,
+    "days": ["A", "B", "C", "D", "E", "F", "G"],
+    "teacher": "Herbert, Megan",
+    "room": "B114",
+    "term": "FY"
+  },
+  {
+    "className": "Physical Ed 12",
+    "block": 4,
+    "days": ["A", "B", "C", "D", "E", "F", "G"],
+    "teacher": "Migliori, Mark",
+    "room": "GYM",
+    "term": "Q1"
+  },
+  {
+    "className": "Health 12",
+    "block": 4,
+    "days": ["A", "B", "C", "D", "E", "F", "G"],
+    "teacher": "Migliori, Mark",
+    "room": "H102",
+    "term": "Q2"
+  },
+  {
+    "className": "Physical Ed 12",
+    "block": 4,
+    "days": ["A", "B", "C", "D", "E", "F", "G"],
+    "teacher": "Migliori, Mark",
+    "room": "GYM",
+    "term": "Q3"
+  },
+  {
+    "className": "Physical Ed 12",
+    "block": 4,
+    "days": ["A", "B", "C", "D", "E", "F", "G"],
+    "teacher": "Migliori, Mark",
+    "room": "GYM",
+    "term": "Q4"
+  },
+  {
+    "className": "English 4",
+    "block": 5,
+    "days": ["A", "B", "C", "D", "E", "F", "G"],
+    "teacher": "Giblin, Wiley",
+    "room": "E101",
+    "term": "FY"
+  },
+  {
+    "className": "Digital Media & Photo Design 2",
+    "block": 6,
+    "days": ["A", "B", "C", "D", "E", "F", "G"],
+    "teacher": "Jennings, Thomas",
+    "room": "B106",
+    "term": "FY"
+  },
+  {
+    "className": "Video Editing & Media Production 1",
+    "block": 7,
+    "days": ["A", "B", "C", "D", "E", "F", "G"],
+    "teacher": "Jennings, Thomas",
+    "room": "B106",
+    "term": "FY"
+  }
+]
